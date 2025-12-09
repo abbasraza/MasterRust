@@ -1,0 +1,37 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# By convention, keep Cargo.lock committed for binaries and workspaces
+# If you intentionally want to ignore it, uncomment the next line
+# Cargo.lock
+
+# VS Code settings and caches
+.vscode/
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS-specific cruft
+.DS_Store
+Thumbs.db
+
+# Rust tooling caches
+/.cargo/
+
+# Node/NPM (if present in mixed repos)
+node_modules/
+
+# Python (if present in mixed repos)
+__pycache__/
+*.pyc
+
+# Misc tooling
+.fleet/
